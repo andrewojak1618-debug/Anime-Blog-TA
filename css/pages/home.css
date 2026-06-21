@@ -1,0 +1,115 @@
+.container-section-home {
+  width: 1440px;
+  height: 515px;
+}
+
+.home-opener {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.opener-img {
+  animation: soft-fade-in 480ms ease both;
+  /* height: 515px; */
+
+  background-image:
+    url("../../assets/images/img-anime/Header Trends die gerade Explodieren/geschwungen-vector.png"),
+    url("../../assets/images/img-anime/Header Trends die gerade Explodieren/all-anime-opener.png");
+  background-blend-mode: hard-light;
+  background-repeat: no-repeat;
+  background-position-y: center;
+  /* max-width: 100%; */
+  padding: 72px var(--page-padding);
+}
+
+.home-page {
+  background-color: var(--color-bg);
+  isolation: isolate;
+  position: relative;
+}
+
+.text-design {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+}
+
+.text-design > h1 {
+  color: #0f101a;
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.text-design > p {
+  color: rgb(11, 0, 0);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.home-hero {
+  align-items: center;
+  animation: page-rise-in 520ms ease 120ms both;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 96px max(var(--page-padding), calc((100vw - 1120px) / 2)) 40px;
+}
+
+.info-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 900px;
+  text-align: center;
+}
+
+.info-content > h2 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 700;
+  margin: 0;
+}
+
+.info-content > p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.38;
+}
+
+.faq-section {
+  animation: page-rise-in 520ms ease 180ms both;
+  display: flex;
+  flex-direction: column;
+  margin: 24px auto 0;
+  max-width: 1120px;
+  padding: 64px var(--page-padding) 40px;
+  text-align: center;
+  width: 100%;
+}
+
+.faq-section > h2 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .opener-img {
+    height: auto;
+    min-height: 515px;
+  }
+
+  .text-design > h1,
+  .info-content > h2 {
+    font-size: 44px;
+  }
+
+  .text-design > p,
+  .info-content > p {
+    font-size: 20px;
+  }
+
+  .home-hero {
+    padding-top: 72px;
+  }
+}
